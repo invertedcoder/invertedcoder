@@ -1,4 +1,4 @@
-![MasterHead](https://media.giphy.com/headers/GitHub/w8ZJLtJbmuph.gif)
+![MasterHead](https://blog.github.com/wp-content/uploads/2020/12/wallpaper_footer_4Ksuper_wide_32_9.png)
 <h4 align="left">I am Debayan, I love to Code .</h1>
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/mhardik003/mhardik003/main/gifs/mario.gif">
